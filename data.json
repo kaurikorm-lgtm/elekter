@@ -207,12 +207,12 @@
       "url": "https://mindenergy.com/insights/knowledge-hub/november-recap-panic-on-the-markets-ahead-of-winter"
     },
     {
-      "title": "Olkiluoto 3 naaseb pärast klapiremonti",
-      "status": "ok",
-      "text": "OL3 (1600 MW) tootmine peatati 26. novembril kell 4.15 protsessisüsteemi klapirikke parandamiseks, kuid TVO teatel naaseb reaktor tootmisse juba sama päeva keskpäeval, oodatust (laupäeva õhtu) varem. Töötav OL3 surub Soome ja seeläbi ka Eesti hinda alla.",
-      "source": "TVO",
-      "url": "https://www.tvo.fi/ajankohtaista/tiedotteetporssitiedotteet/2026/ol3palaasahkontuotantoonarvioituaaiemmin.html",
-      "date": "2026-11-26"
+      "title": "Olkiluoto 3 seisab uuesti umbes nädala",
+      "status": "risk",
+      "text": "OL3 (1600 MW) venttiilirike kordus 26. novembril võimsuse tõstmisel, mistõttu reaktor töötas vähendatud võimsusel ja selle elektritootmine peatatakse 28. novembril uuesti klapi avamiseks ja parandamiseks. Katkestus kestab Yle andmetel umbes kaheksa päeva, st orienteeruvalt detsembri esimese nädala lõpuni. Soome hind tõuseb ja Eesti jääb ilma odavast impordist.",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259551",
+      "date": "2026-11-28"
     },
     {
       "title": "Ilm: külmaoht ja vähene tuul",
