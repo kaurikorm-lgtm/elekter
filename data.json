@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "futuresDate": "27.11.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -209,9 +209,9 @@
     {
       "title": "Olkiluoto 3 seisab uuesti umbes nädala",
       "status": "risk",
-      "text": "OL3 (1600 MW) venttiilirike kordus 26. novembril võimsuse tõstmisel, mistõttu reaktor töötas vähendatud võimsusel ja selle elektritootmine peatatakse 28. novembril uuesti klapi avamiseks ja parandamiseks. Katkestus kestab Yle andmetel umbes kaheksa päeva, st orienteeruvalt detsembri esimese nädala lõpuni. Soome hind tõuseb ja Eesti jääb ilma odavast impordist.",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259551",
+      "text": "OL3 (1600 MW) venttiilirike kordus 26. novembril võimsuse tõstmisel ja reaktori elektritootmine peatati 28. novembril uuesti klapi parandamiseks. Nord Pooli tururaporti järgi on OL3 võrgust väljas 28. novembri õhtust kuni 7. detsembri hommikuni. Soome hind tõuseb ja Eesti jääb ilma odavast impordist.",
+      "source": "Nordic Nuclear Power (Nord Pooli teade)",
+      "url": "https://www.nordiskkarnkraft.se/en/fi/olkiluoto/olkiluoto-3",
       "date": "2026-11-28"
     },
     {
