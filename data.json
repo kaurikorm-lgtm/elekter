@@ -169,28 +169,20 @@
   ],
   "factors": [
     {
-      "title": "Novembri hinnad: Eesti Soome ja Läti-Leedu vahel",
+      "title": "Auvere elektrijaam jälle rivist väljas",
       "status": "risk",
-      "text": "Eesti börsihind on tõusnud kolm nädalat järjest; 14. novembri päeva keskmine on 214 €/MWh, Lätis üle 260 ja Leedus üle 300 €/MWh. Soodsam on ainult Soomes ja Rootsis. 1.–11. novembri keskmine oli Eestis 199,2, Soomes 71, Lätis 304 ja Leedus 295 €/MWh.",
+      "text": "Auvere elektrijaam (umbes 270 MW) seiskus 30. novembri õhtul katla ülekuumendi aurutoru lekke tõttu. Turuteate järgi kestab seisak vähemalt 14. detsembrini; remondi viis ja kestus selguvad, kui leke on kättesaadav. Tuulevaiksel ajal suurendab see Eesti sõltuvust impordist ja hinnatippe.",
       "source": "ERR",
-      "url": "https://www.err.ee/1610195524/eestis-on-remonttoode-tottu-suur-elektridefitsiit",
-      "date": "2026-11-13"
-    },
-    {
-      "title": "Auvere tagasi, Läti-Leedu jaamad remondis",
-      "status": "risk",
-      "text": "Auvere elektrijaam (umbes 270 MW) toodab pärast üle kuu kestnud seisakut taas alates 13. novembrist, kuid osalise võimsusega. Lätis ja Leedus on endiselt remondis gaasijaamu kokku umbes kahe Auvere jagu ning Rootsis umbes 4000 MW tuumavõimsust. Enefiti hinnangul vähendavad naasnud jaamad eelkõige hinnatippe tuulevaiksel ajal, kuid püsivalt odavamat hinda need ei taga.",
-      "source": "Postimees",
-      "url": "https://majandus.postimees.ee/8585840/auvere-ja-olkiluoto-3-naasid-turule-kas-viimaks-on-lootust-odavamale-borsielektrile",
-      "date": "2026-11-18"
+      "url": "https://www.err.ee/1610213977/auvere-elektrijaam-on-alates-esmaspaeva-ohtust-rivist-valjas",
+      "date": "2026-12-03"
     },
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Ringhals 4 võeti 1. detsembril jahutuspumba tihendi lekke tõttu uuesti tootmisest välja vaid nädal pärast taaskäivitust; esialgne tagasitulek on 14.–15. detsembri öösel. Ringhals 3 naasmine on lükatud 20. detsembrini, Forsmark 2 lühiseisak lõpeb 2. detsembril. Lõuna-Rootsi defitsiit ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
-      "source": "Energinyheter",
-      "url": "https://www.energinyheter.se/20261201/35765/nytt-reaktorstopp-pa-ringhals-4-over-1-100-mw-forsvinner-fran-elmarknaden",
-      "date": "2026-12-01"
+      "text": "3. detsembri seisuga töötab Rootsi kuuest reaktorist kolm. Ringhals 4 seisab alates 1. detsembrist jahutuspumba tihendi lekke tõttu (tagasi esialgu 14. detsembril), Ringhals 3 naasmine on lükatud 20. detsembrini ja Forsmark 2 on elektrimootori rikke tõttu väljas, tagasi oodatakse 4. detsembril. Lõuna-Rootsi defitsiit ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
+      "source": "Nordic Nuclear Power (Nord Pooli teated)",
+      "url": "https://www.nordiskkarnkraft.se/en/se",
+      "date": "2026-12-03"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -230,6 +222,14 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
       "date": "2026-11-21"
+    },
+    {
+      "title": "Valitsuse talvine toetus võrgutasule",
+      "status": "ok",
+      "text": "Valitsus otsustas detsembrist märtsi lõpuni katta Eleringi põhivõrgutasu ülekoormustasu tuludest (vajab Konkurentsiameti kinnitust) ning hüvitada kodutarbijatele võrgutasu kuni 300 kWh kuus (näide: umbes 29 € väiksem arve kuus). Toetus kehtib nii börsi- kui fikseeritud hinnaga lepingutele ja kajastub arvetel alates jaanuarist; börsihinda see ei muuda.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610214247/valitsus-otsustas-leevendada-talviseid-energiaarveid",
+      "date": "2026-12-03"
     }
   ]
 }
