@@ -179,10 +179,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "4. detsembri seisuga töötab Rootsi kuuest reaktorist neli: Forsmark 2 naasis pärast korduvaid käivitusprobleeme ja tõstab võimsust. Ringhals 4 seisab jahutuspumba tihendi lekke tõttu (tagasi esialgu 14. detsembril) ja Ringhals 3 naasmine on lükatud 20. detsembrini. Lõuna-Rootsi defitsiit ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
+      "text": "6. detsembri seisuga töötab Rootsi kuuest reaktorist neli, kuid Forsmark 2 annab klapipiirangu tõttu vaid umbes 720 MW. Ringhals 4 seisab reaktori jahutuspumba lekke tõttu (tagasi esialgu 14. detsembril) ja Ringhals 3 naasmine on turuteate järgi 20. detsembril. Lõuna-Rootsi defitsiit ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
       "source": "Nordic Nuclear Power (Nord Pooli teated)",
-      "url": "https://www.nordiskkarnkraft.se/en/se",
-      "date": "2026-12-04"
+      "url": "https://www.nordiskkarnkraft.se/en/se/ringhals/ringhals-3",
+      "date": "2026-12-06"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -195,10 +195,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu Baltikumis elektri hinna. ELi gaasihoidlad on täis alla 65% (viie aasta keskmine samal ajal umbes 84%). Euroopa gaasi hind (TTF) langes 2. detsembri hommikul umbes 83 €/MWh-ni, sest detsembri keskpaigaks oodatakse leebemat ilma; jaanuaris jõustub Venemaa gaasi impordikeeld.",
-      "source": "Tradingpedia",
-      "url": "https://www.tradingpedia.com/2026/12/02/eu-gas-falls-near-e82-50-even-as-crude-extends-rally/",
-      "date": "2026-12-02"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 4. detsembril umbes 78,5 €/MWh-ni, kahe kuu madalaimale tasemele, sest LNG-d saabub rohkem; ELi gaasihoidlad on aga täis alla 64% (viie aasta keskmine samal ajal 83%). Jaanuaris jõustub Venemaa gaasi impordikeeld.",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/08857adb-bc19-4358-b362-238c09510ff7",
+      "date": "2026-12-04"
     },
     {
       "title": "Põhjamaade veehoidlad",
@@ -208,12 +208,12 @@
       "url": "https://mindenergy.com/insights/knowledge-hub/november-recap-panic-on-the-markets-ahead-of-winter"
     },
     {
-      "title": "Olkiluoto 3 seisab uuesti umbes nädala",
-      "status": "risk",
-      "text": "OL3 (1600 MW) venttiilirike kordus 26. novembril võimsuse tõstmisel ja reaktori elektritootmine peatati 28. novembril uuesti klapi parandamiseks. Nord Pooli tururaporti järgi on OL3 võrgust väljas 28. novembri õhtust kuni 7. detsembri hommikuni. Soome hind tõuseb ja Eesti jääb ilma odavast impordist.",
-      "source": "Nordic Nuclear Power (Nord Pooli teade)",
-      "url": "https://www.nordiskkarnkraft.se/en/fi/olkiluoto/olkiluoto-3",
-      "date": "2026-11-28"
+      "title": "Olkiluoto 3 taas töös",
+      "status": "ok",
+      "text": "OL3 (1600 MW) naasis pärast klapiremonti elektritootmisse 6. detsembril kell 12.54. Kui reaktor jõuab täisvõimsusele, langetab see Soome hinda ja suurendab odavat importi Eestisse; viimastel nädalatel on OL3 aga korduvalt rikete tõttu seiskunud.",
+      "source": "TVO",
+      "url": "https://www.tvo.fi/ajankohtaista/tiedotteetporssitiedotteet/2026/ol3palasisahkontuotantoon.html",
+      "date": "2026-12-06"
     },
     {
       "title": "Ilm: külmaoht ja vähene tuul",
