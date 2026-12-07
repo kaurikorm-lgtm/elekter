@@ -204,10 +204,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 4. detsembril umbes 78,5 €/MWh-ni, kahe kuu madalaimale tasemele, sest LNG-d saabub rohkem; ELi gaasihoidlad on aga täis alla 64% (viie aasta keskmine samal ajal 83%). Jaanuaris jõustub Venemaa gaasi impordikeeld.",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/08857adb-bc19-4358-b362-238c09510ff7",
-      "date": "2026-12-04"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 7. detsembril umbes 79 €/MWh-ni, esimest korda alates oktoobri algusest alla 80 €/MWh, sest USA LNG-d suunatakse Euroopasse; ELi gaasihoidlad on aga täis vaid 61% (aasta varem 74%). Jaanuaris jõustub Venemaa gaasi impordikeeld.",
+      "source": "FinScans",
+      "url": "https://finscans.com/news/2026/12/07/european-gas-prices-slip-below-80-for-first-time-since",
+      "date": "2026-12-07"
     },
     {
       "title": "Põhjamaade veehoidlad",
@@ -217,12 +217,12 @@
       "url": "https://mindenergy.com/insights/knowledge-hub/november-recap-panic-on-the-markets-ahead-of-winter"
     },
     {
-      "title": "Olkiluoto 3 taas töös",
-      "status": "ok",
-      "text": "OL3 (1600 MW) naasis pärast klapiremonti elektritootmisse 6. detsembril kell 12.54. Kui reaktor jõuab täisvõimsusele, langetab see Soome hinda ja suurendab odavat importi Eestisse; viimastel nädalatel on OL3 aga korduvalt rikete tõttu seiskunud.",
-      "source": "TVO",
-      "url": "https://www.tvo.fi/ajankohtaista/tiedotteetporssitiedotteet/2026/ol3palasisahkontuotantoon.html",
-      "date": "2026-12-06"
+      "title": "Olkiluoto 3 käivitub takistustega",
+      "status": "watch",
+      "text": "OL3 (1600 MW) naasis pärast klapiremonti võrku 6. detsembril, kuid 7. detsembri õhtul piiras turbiinipoolne rike, mida veel uuritakse, võimsuse umbes 440 MW-ni vähemalt 8. detsembri hommikuni. Täisvõimsusel langetaks OL3 Soome hinda ja suurendaks odavat importi Eestisse, kuid viimastel nädalatel on see korduvalt rikete tõttu seiskunud.",
+      "source": "Nordic Nuclear Power (TVO turuteade)",
+      "url": "https://www.nordiskkarnkraft.se/en/fi/olkiluoto/olkiluoto-3",
+      "date": "2026-12-07"
     },
     {
       "title": "Ilm: külmaoht ja vähene tuul",
