@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "futuresDate": "05.12.2026",
+  "futuresDate": "07.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
     "url": "https://sahkotutka.fi/futuurit"
@@ -25,64 +25,64 @@
     {
       "period": "2027-01",
       "label": "Jaan 2027",
-      "system": 135.4,
-      "fi": 122.15
+      "system": 130.27,
+      "fi": 117.38
     },
     {
       "period": "2027-02",
       "label": "Veebr 2027",
-      "system": 133.93,
-      "fi": 125.64
+      "system": 129.2,
+      "fi": 120.95
     },
     {
       "period": "2027-03",
       "label": "Märts 2027",
-      "system": 100.35,
-      "fi": 66.1
+      "system": 96.0,
+      "fi": 63.86
     },
     {
       "period": "2027-04",
       "label": "Apr 2027",
-      "system": 92.25,
-      "fi": 77.33
+      "system": 89.0,
+      "fi": 75.53
     },
     {
       "period": "2027-05",
       "label": "Mai 2027",
-      "system": 56.9,
-      "fi": 41.98
+      "system": 54.87,
+      "fi": 41.4
     },
     {
       "period": "2027-06",
       "label": "Juuni 2027",
-      "system": 44.25,
-      "fi": 29.33
+      "system": 42.1,
+      "fi": 28.63
     }
   ],
   "quarters": [
     {
       "label": "Q1 2027",
       "winter": true,
-      "system": 122.75,
-      "fi": 104.08
+      "system": 118.04,
+      "fi": 99.97
     },
     {
       "label": "Q2 2027",
       "winter": false,
-      "system": 64.85,
-      "fi": 49.93
+      "system": 62.4,
+      "fi": 48.93
     },
     {
       "label": "Q3 2027",
       "winter": false,
-      "system": 44.0,
-      "fi": 34.68
+      "system": 42.8,
+      "fi": 32.82
     },
     {
       "label": "Q4 2027",
       "winter": true,
-      "system": 68.5,
-      "fi": 63.5
+      "system": 67.7,
+      "fi": 62.85
     }
   ],
   "alexela": {
@@ -164,6 +164,15 @@
         "2026-12": 96.24,
         "2027-01": 126.64,
         "2027-02": 131.33
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "approx": false,
+      "fi": {
+        "2027-01": 117.38,
+        "2027-02": 120.95,
+        "2027-03": 63.86
       }
     }
   ],
