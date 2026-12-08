@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "futuresDate": "08.12.2026",
+  "updated": "2026-12-09",
+  "futuresDate": "09.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
     "url": "https://sahkotutka.fi/futuurit"
@@ -25,64 +25,64 @@
     {
       "period": "2027-01",
       "label": "Jaan 2027",
-      "system": 130.27,
-      "fi": 117.38
+      "system": 131.4,
+      "fi": 119.4
     },
     {
       "period": "2027-02",
       "label": "Veebr 2027",
-      "system": 129.2,
-      "fi": 120.95
+      "system": 130.0,
+      "fi": 122.65
     },
     {
       "period": "2027-03",
       "label": "Märts 2027",
-      "system": 96.0,
-      "fi": 63.86
+      "system": 96.5,
+      "fi": 64.5
     },
     {
       "period": "2027-04",
       "label": "Apr 2027",
-      "system": 89.0,
-      "fi": 75.53
+      "system": 89.5,
+      "fi": 75.0
     },
     {
       "period": "2027-05",
       "label": "Mai 2027",
-      "system": 54.87,
-      "fi": 41.4
+      "system": 55.88,
+      "fi": 41.38
     },
     {
       "period": "2027-06",
       "label": "Juuni 2027",
-      "system": 42.1,
-      "fi": 28.63
+      "system": 42.49,
+      "fi": 27.99
     }
   ],
   "quarters": [
     {
       "label": "Q1 2027",
       "winter": true,
-      "system": 118.04,
-      "fi": 99.97
+      "system": 119.0,
+      "fi": 102.0
     },
     {
       "label": "Q2 2027",
       "winter": false,
-      "system": 62.4,
-      "fi": 48.93
+      "system": 62.7,
+      "fi": 48.2
     },
     {
       "label": "Q3 2027",
       "winter": false,
-      "system": 42.8,
-      "fi": 32.82
+      "system": 43.0,
+      "fi": 32.58
     },
     {
       "label": "Q4 2027",
       "winter": true,
-      "system": 67.7,
-      "fi": 62.85
+      "system": 68.38,
+      "fi": 62.91
     }
   ],
   "alexela": {
