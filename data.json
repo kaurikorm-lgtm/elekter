@@ -188,10 +188,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Vattenfall lükkas 7. detsembril Ringhals 3 taaskäivituse juba üheksandat korda edasi, nüüd 28. detsembrile, sest oodatakse reaktori jahutuspumba tihendi kontrolli; mais alanud hooldus võib kujuneda Rootsi pikimaks reaktoriseisakuks kümne aasta jooksul. Ringhals 4 seisab jahutuspumba lekke tõttu (tagasi esialgu 14. detsembril) ja Forsmark 2 töötab ventiilirikke tõttu poolel võimsusel, nii et kuuest reaktorist annab täisvõimsust vaid kolm. Lõuna-Rootsi hind on 2022. aastast saati kõrgeim ning see ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
-      "source": "Börskollen",
-      "url": "https://www.borskollen.se/nyheter/27/ringhals-3-skjuts-upp-for-nionde-gangen-kan-bli-langsta-stoppet-pa-tio-ar",
-      "date": "2026-12-08"
+      "text": "Vattenfall lükkas 7. detsembril Ringhals 3 taaskäivituse juba üheksandat korda edasi, nüüd 28. detsembrile, sest oodatakse reaktori jahutuspumba tihendi kontrolli; mais alanud hooldus võib kujuneda Rootsi pikimaks reaktoriseisakuks kümne aasta jooksul. Ringhals 4 seisab tihendilekke tõttu (tagasi esialgu 14. detsembril), Forsmark 2 tõstab pärast rikke kõrvaldamist taas võimsust; 9. detsembri seisuga töötab kuuest reaktorist neli. Lõuna-Rootsi hind on 2022. aastast saati kõrgeim ning see ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
+      "source": "Nordisk Kärnkraft",
+      "url": "https://www.nordiskkarnkraft.se/en/se",
+      "date": "2026-12-09"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -218,12 +218,12 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Olkiluoto 3 käivitub takistustega",
-      "status": "watch",
-      "text": "OL3 (1600 MW) naasis pärast klapiremonti võrku 6. detsembril, kuid turbiinipoolse rikke tõttu piirati võimsus umbes 440 MW-ni; TVO hinnangul saab rikke parandatud 8. detsembri hommikuks. Täisvõimsusel langetaks OL3 Soome hinda ja suurendaks odavat importi Eestisse, kuid viimastel nädalatel on see korduvalt rikete tõttu seiskunud.",
+      "title": "Olkiluoto 3 taas täisvõimsusel",
+      "status": "ok",
+      "text": "OL3 (1600 MW) tootis pärast turbiinipoolset riket mõned päevad vaid umbes 440 MW, kuid Nord Pooli turuteate järgi lõppes piirang 8. detsembri õhtul ja reaktor töötab jälle täisvõimsusel. See langetab Soome hinda ja suurendab odavat importi Eestisse, kuigi pärast sügisest hooldust on OL3 korduvalt rikete tõttu seiskunud.",
       "source": "Yle",
-      "url": "https://yle.fi/a/74-20260959",
-      "date": "2026-12-07"
+      "url": "https://yle.fi/a/74-20261383",
+      "date": "2026-12-09"
     },
     {
       "title": "Ilm: külmaoht ja vähene tuul",
