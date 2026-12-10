@@ -178,12 +178,12 @@
   ],
   "factors": [
     {
-      "title": "Auvere elektrijaam jälle rivist väljas",
-      "status": "risk",
-      "text": "Auvere elektrijaam (umbes 270 MW) seiskus 30. novembri õhtul katla ülekuumendi aurutoru lekke tõttu. Turuteate järgi kestab seisak vähemalt 14. detsembrini; remondi viis ja kestus selguvad, kui leke on kättesaadav. Tuulevaiksel ajal suurendab see Eesti sõltuvust impordist ja hinnatippe.",
-      "source": "ERR",
-      "url": "https://www.err.ee/1610213977/auvere-elektrijaam-on-alates-esmaspaeva-ohtust-rivist-valjas",
-      "date": "2026-12-03"
+      "title": "Auvere elektrijaam taas töös",
+      "status": "watch",
+      "text": "Auvere elektrijaam (umbes 270 MW), mis seiskus 30. novembril katla aurutoru lekke tõttu, käivitati turuteadete järgi 10. detsembri varahommikul – oodatust (14. detsember) varem – ja deklareeritud võimsus on taas täis. Jaam on sel aastal korduvalt rikete tõttu seiskunud, seega uue rikke oht püsib.",
+      "source": "Auvere Monitor (Nord Pooli turuteated)",
+      "url": "https://kasauvereonkatki.ee/",
+      "date": "2026-12-10"
     },
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
