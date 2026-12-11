@@ -13,7 +13,7 @@
     --text: #0b0b0b; --text-2: #52514e; --muted: #7a7974;
     --series: #2a78d6; --series-soft: #cde2fb; --grid: #ebeae6;
     --risk: #c43c3b; --watch: #b07700; --ok: #0a8a0a;
-    --s-fi: #1baf7a; --s-lv: #eb6834;
+    --s-fi: #1baf7a; --s-lv: #eb6834; --fix: #5ab4ec;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -21,7 +21,7 @@
       --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e88;
       --series: #3987e5; --series-soft: #184f95; --grid: #2a2a28;
       --risk: #e66767; --watch: #e0a530; --ok: #3fbf3f;
-      --s-fi: #199e70; --s-lv: #d95926;
+      --s-fi: #199e70; --s-lv: #d95926; --fix: #7cc8f6;
     }
   }
   * { box-sizing: border-box; }
@@ -129,7 +129,7 @@
       <svg id="spot" role="img" aria-label="Eesti börsihind viimased 72 ja järgmised 48 tundi" width="100%"></svg>
       <div class="tip" id="spotTip"></div>
     </div>
-    <div class="legend" id="zoneToggles"><span><i style="background:var(--series)"></i>Eesti</span><span id="avgLegend" hidden><i style="background:none;border-top:2px dashed var(--text);height:0;width:14px;vertical-align:3px;border-radius:0"></i>päeva keskmine</span>
+    <div class="legend" id="zoneToggles"><span><i style="background:var(--series)"></i>Eesti</span><span id="avgLegend" hidden><i style="background:none;border-top:2px dashed var(--text);height:0;width:14px;vertical-align:3px;border-radius:0"></i>päeva keskmine</span><span id="fixLegend" hidden><i style="background:none;border-top:2px dashed var(--fix);height:0;width:14px;vertical-align:3px;border-radius:0"></i>Alexela fikshind</span>
       <label style="cursor:pointer"><input type="checkbox" data-z="fi"> <i style="background:var(--s-fi)"></i>Soome</label>
       <label style="cursor:pointer"><input type="checkbox" data-z="lv"> <i style="background:var(--s-lv)"></i>Läti ja Leedu</label></div>
     <div class="legend" style="margin-top:6px">
@@ -292,6 +292,7 @@ function render(D) {
 
   // Recommendation
   const A = D.alexela;
+  window._fix = A; if (window._spot) drawSpot(window._spot);
   const pf = next.w ? D.profileFactor.winter : D.profileFactor.summer;
   const thr = next.mid * pf;
   let reco = `<p>${A.nextMonth}: oodatav Eesti börsihind on <b>${fmt(next.mid)} s/kWh</b>. Arvestades, et elektriküte tarbib ka kallimatel tundidel (kordaja ${fmt(pf, 2)}), maksaksid börsipaketiga umbes <b>${fmt(thr)} s/kWh</b>.</p>`;
@@ -595,6 +596,17 @@ function plan() {
   out.innerHTML = h;
 }
 
+// Alexela „Vali ise” fikseeritud baashind (s/kWh KM-ga, ilma marginaalita) antud ajahetke kuu järgi
+const ET_MON = ["Jaanuar","Veebruar","Märts","Aprill","Mai","Juuni","Juuli","August","September","Oktoober","November","Detsember"];
+function fixAt(t) {
+  const A = window._fix; if (!A || !A.known) return null;
+  const d = new Date(t * 1000);
+  const mo = +d.toLocaleString("en-GB", { timeZone: tz, month: "numeric" }), yr = +d.toLocaleString("en-GB", { timeZone: tz, year: "numeric" });
+  const k = A.known.find(x => x.month === `${ET_MON[mo - 1]} ${yr}`);
+  if (!k || typeof k.price !== "number") return null;
+  return netOn() ? k.price + netFee(t, document.getElementById("netPkg").value) + FEES_SUM : k.price;
+}
+
 function visZones() {
   const Z = window._zones || {}, out = {};
   document.querySelectorAll("#zoneToggles input:checked").forEach(c => { if (Z[c.dataset.z]) out[c.dataset.z] = Z[c.dataset.z]; });
@@ -621,7 +633,11 @@ function drawSpot(allPts) {
   const pts = allPts.filter(p => p.t + 900 > t0 && p.t < t1);
   const vis = pts.length ? pts : allPts;
   const span = t1 - t0, zoomed = span <= 30 * 3600;
-  const allVis = vis.concat(...Object.values(visZones()).map(a => a.filter(p => p.t + 900 > t0 && p.t < t1)));
+  const showFix = ["today", "tomorrow", "next12"].includes(window._range);
+  const fixPts = [];
+  if (showFix) for (let t = Math.floor(t0 / 900) * 900; t < t1; t += 900) { const v = fixAt(t); if (v != null) fixPts.push({ t, v }); }
+  document.getElementById("fixLegend").hidden = !fixPts.length;
+  const allVis = vis.concat(fixPts, ...Object.values(visZones()).map(a => a.filter(p => p.t + 900 > t0 && p.t < t1)));
   const vmax = Math.max(1, ...allVis.map(p => p.v)), vmin = Math.min(0, ...allVis.map(p => p.v));
   const step = vmax > 40 ? 10 : vmax > 15 ? 5 : vmax > 6 ? 2 : 1, top = Math.ceil(vmax / step) * step, bot = Math.floor(vmin / step) * step;
   const x = t => m.l + (W - m.l - m.r) * (t - t0) / (t1 - t0);
@@ -650,6 +666,11 @@ function drawSpot(allPts) {
   if (Z.lv && Z.lv.length) s += `<path d="${zpath(inR(Z.lv))}" fill="none" stroke="var(--s-lv)" stroke-width="1.5" opacity=".9"/>`;
   if (Z.fi && Z.fi.length) s += `<path d="${zpath(inR(Z.fi))}" fill="none" stroke="var(--s-fi)" stroke-width="1.5" opacity=".9"/>`;
   s += `<path d="${d}" fill="none" stroke="var(--series)" stroke-width="2" stroke-linejoin="round"/>`;
+  if (fixPts.length) {
+    s += `<path d="${zpath(fixPts)}" fill="none" stroke="var(--fix)" stroke-width="2" stroke-dasharray="6 4"/>`;
+    const lp = fixPts[0], LX = Math.max(m.l, x(lp.t)) + 4;
+    s += `<text x="${LX}" y="${y(lp.v) - 7}" style="fill:var(--fix);font-size:11px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:3px">Alexela fiks ${fmt(lp.v)}</text>`;
+  }
   // päeva keskmised (katkendjoon) – arvutatakse terve päeva hindadest
   const showAvg = ["today", "next12"].includes(window._range);
   document.getElementById("avgLegend").hidden = !showAvg;
@@ -677,7 +698,8 @@ function drawSpot(allPts) {
     dot.setAttribute("cx", X); dot.setAttribute("cy", y(p.v)); dot.setAttribute("opacity", 1);
     const zv = k => { const q = ((window._zones || {})[k] || []).find(o => o.t === p.t); return q ? fmt(q.v, 2) : "–"; };
     const VZ = visZones(), extra = [VZ.fi && `Soome ${zv("fi")}`, VZ.lv && `Läti/Leedu ${zv("lv")}`].filter(Boolean).join(" · ");
-    tip.innerHTML = `<b>${dmy(p.t)} ${hm(p.t)}–${hm(p.t + 900)}</b><br>${extra ? "Eesti " : ""}<b>${fmt(p.v, 2)}</b> s/kWh${extra ? "<br>" + extra : ""}`;
+    const fq = fixPts.find(o => o.t === p.t);
+    tip.innerHTML = `<b>${dmy(p.t)} ${hm(p.t)}–${hm(p.t + 900)}</b><br>${extra ? "Eesti " : ""}<b>${fmt(p.v, 2)}</b> s/kWh${extra ? "<br>" + extra : ""}${fq ? `<br><span style="color:var(--fix)">Alexela fiks ${fmt(fq.v, 2)}</span>` : ""}`;
     tip.style.opacity = 1;
     let left = X * sc - tip.offsetWidth / 2; left = Math.max(0, Math.min(left, wrap.clientWidth - tip.offsetWidth));
     tip.style.left = left + "px"; tip.style.top = Math.max(0, y(p.v) * sc - tip.offsetHeight - 10) + "px";
