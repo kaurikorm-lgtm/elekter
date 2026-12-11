@@ -234,7 +234,7 @@
       <svg id="mapSvg" role="img" aria-label="Hinnatsoonide kaart: Rootsi, Soome, Eesti, Läti, Leedu ja Poola" viewBox="0 0 520 470"></svg>
       <div class="tip" id="mapTip" style="white-space:normal;max-width:260px"></div>
     </div>
-    <div class="legend"><span><i style="background:none;border-top:4px solid var(--text);height:0;width:18px;vertical-align:3px;border-radius:0"></i>sama hind</span><span><i style="background:none;border-top:2px dashed var(--muted);height:0;width:18px;vertical-align:3px;border-radius:0"></i>erinev hind</span><span><i style="background:none;border-top:4px solid var(--risk);height:0;width:18px;vertical-align:3px;border-radius:0"></i>ühendus täis</span><span>Mida kallim tsoon, seda tugevam ring</span><span><i style="background:var(--watch);border-radius:6px;width:18px"></i>/ <i style="background:var(--risk);border-radius:6px;width:18px"></i>plaaniline / plaaniväline katkestus, MW</span></div>
+    <div class="legend"><span><i style="background:none;border-top:4px solid var(--text);height:0;width:18px;vertical-align:3px;border-radius:0"></i>sama hind</span><span><i style="background:none;border-top:2px dashed var(--muted);height:0;width:18px;vertical-align:3px;border-radius:0"></i>erinev hind</span><span><i style="background:none;border-top:4px solid var(--risk);height:0;width:18px;vertical-align:3px;border-radius:0"></i>ühendus täis</span><span>Mida kallim tsoon, seda tugevam ring</span><span>Hõlju tsooni või ühenduse kohal, et näha hinda, ülekannet ja katkestusi</span></div>
     <p class="note" id="mapNote"></p>
   </section>
   <section class="card" id="flowCard" hidden>
@@ -706,16 +706,8 @@ function drawMap() {
     if (link) h += `<br>Plaanitud ülekanne: <b>${link.txt} ${mw(link.v)}</b>` + (link.u != null ? `, ${Math.round(link.u * 100)}% võimsusest` : "");
     const eu = ummAt(t, u => u.kind === "trans" && ((u.from === a && u.to === b) || (u.from === b && u.to === a)));
     info[key] = h + ummHtml(eu);
-    if (eu.length) { const mx = (A.x + B.x) / 2, my = (A.y + B.y) / 2;
-      s += `<g><circle cx="${mx}" cy="${my}" r="8" fill="${eu.some(u => !u.planned) ? "var(--risk)" : "var(--watch)"}"/><text x="${mx}" y="${my + 4}" text-anchor="middle" style="fill:#fff;font-size:11px;font-weight:700">!</text></g>`; }
+
     hit += `<line data-k="${key}" x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="transparent" stroke-width="18" style="cursor:help"/>`;
-    if (link) {
-      const mx = (A.x + B.x) / 2 + 14, my = (A.y + B.y) / 2 + 4;
-      const col = full ? "var(--risk)" : link.u >= 0.8 ? "var(--watch)" : "var(--text-2)";
-      lab += `<text x="${mx}" y="${my}" style="fill:${col};font-size:12.5px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${full ? "täis · " : Math.round((link.u || 0) * 100) + "% · "}${mw(link.v)}</text>`;
-      lab += `<text x="${mx}" y="${my + 15}" style="fill:var(--muted);font-size:11.5px;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${link.txt}</text>`;
-      hit += `<rect data-k="${a}-${b}" x="${mx - 4}" y="${my - 14}" width="130" height="36" fill="transparent" style="cursor:help"/>`;
-    }
   });
   Object.entries(MAP_Z).forEach(([z, Z]) => {
     const isEE = z === "ee", r = isEE ? 20 : 15, v = kv(raw[z]);
@@ -726,7 +718,6 @@ function drawMap() {
       (day.length >= 80 ? `<br>Päeva keskmine ${fmt(day.reduce((p, q) => p + q, 0) / day.length * 1.24 / 10, 2)} s/kWh` : "") +
       ummHtml(ummAt(t, u => (u.kind === "prod" && u.zone === z) || (u.kind === "trans" && u.from === z && u.to === z) ||
         (u.kind === "trans" && u.from !== u.to && (u.from === z || u.to === z) && !MAP_E.some(([p, q]) => (p === u.from && q === u.to) || (p === u.to && q === u.from)))));
-    const nu = ummAt(t, u => u.kind === "prod" && u.zone === z);
     hit += `<circle data-k="${z}" cx="${Z.x}" cy="${Z.y}" r="${r + 10}" fill="transparent" style="cursor:help"/>`;
     const LW = 70, lxx = Z.side === "l" ? Z.x - r - 8 - LW : Z.x + r + 4;
     hit += `<rect data-k="${z}" x="${lxx}" y="${Z.y - 20}" width="${LW + 4}" height="42" fill="transparent" style="cursor:help"/>`;
@@ -734,8 +725,7 @@ function drawMap() {
     const lx = Z.side === "l" ? Z.x - r - 8 : Z.x + r + 8, anc = Z.side === "l" ? "end" : "start";
     s += `<text x="${lx}" y="${Z.y - 3}" text-anchor="${anc}" style="fill:var(--text-2)${isEE ? ";font-weight:700;fill:var(--text)" : ""}">${Z.n}</text>`;
     s += `<text class="pv" x="${lx}" y="${Z.y + 15}" text-anchor="${anc}" ${isEE ? `style="font-weight:700"` : ""}>${v == null ? "–" : fmt(v, 2)}</text>`;
-    if (nu.length) { const tot = nu.reduce((a, u) => a + u.mw, 0), bx = Z.x, by = Z.y - r - 9;
-      s += `<g><rect x="${bx - 22}" y="${by - 9}" width="44" height="16" rx="8" fill="${nu.some(u => !u.planned) ? "var(--risk)" : "var(--watch)"}"/><text x="${bx}" y="${by + 3}" text-anchor="middle" style="fill:#fff;font-size:10.5px;font-weight:700">−${tot >= 1000 ? fmt(tot / 1000, 1) + "k" : Math.round(tot)}</text></g>`; }
+
   });
   const svg = document.getElementById("mapSvg");
   svg.innerHTML = s + lab + hit.split("\n").join("");
