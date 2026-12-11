@@ -50,8 +50,30 @@ for day_offset in (0, 1):
     except Exception as e:
         print(f"Nord Pool {day}: {e}")
 
-for zone in ZONES:
-    out[zone].sort(key=lambda p: p[0])
+# Naabertsoonid ülekandekaardi jaoks (Rootsi ja Poola) – ainult Nord Pooli andmeportaalist.
+EXTRA = ("se1", "se2", "se3", "se4", "pl")
+for z in EXTRA:
+    out[z] = []
+day = (start.astimezone(cet) - dt.timedelta(days=1)).date()
+while day <= end.astimezone(cet).date():
+    try:
+        np = get_json("https://dataportal-api.nordpoolgroup.com/api/DayAheadPrices"
+                      f"?date={day.isoformat()}&market=DayAhead&deliveryArea={','.join(z.upper() for z in EXTRA)}&currency=EUR")
+        for e in (np or {}).get("multiAreaEntries") or []:
+            t = int(dt.datetime.fromisoformat(e["deliveryStart"].replace("Z", "+00:00")).timestamp())
+            if t < start.timestamp() or t > end.timestamp():
+                continue
+            area = e.get("entryPerArea") or {}
+            for z in EXTRA:
+                v = area.get(z.upper())
+                if v is not None:
+                    out[z].append([t, round(float(v), 2)])
+    except Exception as e:
+        print(f"Nord Pool naabrid {day}: {e}")
+    day += dt.timedelta(days=1)
+
+for zone in ZONES + EXTRA:
+    out[zone] = sorted({p[0]: p for p in out[zone]}.values(), key=lambda p: p[0])
 with open("prices.json", "w") as f:
     json.dump(out, f, separators=(",", ":"))
 print(len(out["ee"]), "EE points", out["error"] or "")

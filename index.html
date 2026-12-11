@@ -79,6 +79,13 @@
   .tabs a:hover { color: var(--text); }
   .tabs a[aria-current="page"] { color: var(--series); border-bottom-color: var(--series); }
   .tg { display: none; }
+  .mapctl { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 4px; }
+  .mapctl input { flex: 1 1 220px; accent-color: var(--series); }
+  .maptl { font-variant-numeric: tabular-nums; font-size: .9rem; min-width: 120px; color: var(--text-2); }
+  .mapctl button { font: inherit; font-size: .85rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; }
+  #mapSvg { display: block; width: 100%; max-width: 560px; margin: 0 auto; height: auto; }
+  #mapSvg text { font-size: 14px; }
+  #mapSvg .pv { font-size: 15px; fill: var(--text); font-variant-numeric: tabular-nums; }
   body[data-tab="tana"] .tg[data-tg="tana"], body[data-tab="prognoos"] .tg[data-tg="prognoos"],
   body[data-tab="mojutajad"] .tg[data-tg="mojutajad"], body[data-tab="andmed"] .tg[data-tg="andmed"],
   body[data-tab="ulekanne"] .tg[data-tg="ulekanne"] { display: block; }
@@ -215,6 +222,18 @@
   </div>
 
   <div class="tg" data-tg="ulekanne">
+  <section class="card" id="mapCard" hidden>
+    <h2>Hinnad naabertsoonides samal hetkel</h2>
+    <p class="note" style="margin-top:-6px">s/kWh, kõigile tsoonidele on võrdluse huvides lisatud Eesti käibemaks 24%. Kui kahe tsooni hind on sama, ei ole nende vaheline ühendus kitsaskoht. Eesti ühenduste juures on näha börsi plaanitud ülekanne.</p>
+    <div class="mapctl">
+      <input type="range" id="mapT" aria-label="Ajahetk">
+      <span id="mapTL" class="maptl"></span>
+      <button type="button" id="mapNow">praegu</button>
+    </div>
+    <svg id="mapSvg" role="img" aria-label="Hinnatsoonide kaart: Rootsi, Soome, Eesti, Läti, Leedu ja Poola" viewBox="0 0 520 470"></svg>
+    <div class="legend"><span><i style="background:none;border-top:4px solid var(--text);height:0;width:18px;vertical-align:3px;border-radius:0"></i>sama hind</span><span><i style="background:none;border-top:2px dashed var(--muted);height:0;width:18px;vertical-align:3px;border-radius:0"></i>erinev hind</span><span><i style="background:none;border-top:4px solid var(--risk);height:0;width:18px;vertical-align:3px;border-radius:0"></i>ühendus täis</span><span>Mida kallim tsoon, seda tugevam ring</span></div>
+    <p class="note" id="mapNote"></p>
+  </section>
   <section class="card" id="flowCard" hidden>
     <h2>Ülekanne naabritega</h2>
     <p class="note" style="margin-top:-6px">Kas Soome–Eesti kaablid (Estlink) on täis? Kui ei ole, on Eesti hind sama mis Soomes. Kui on täis ja elekter liigub Eestist edasi Lätti, kujuneb Eesti hind koos Läti ja Leeduga.</p>
@@ -411,7 +430,7 @@ fetch("flows.json?v=" + Date.now()).then(r => r.ok ? r.json() : null).then(F => 
   document.getElementById("flowNote").textContent =
     `Allikas: Elering (börsi kaudu plaanitud ülekanne ja ülekandevõimsus, 15 min kaupa). Plaan on teada kuni ${dmy(last)} ${hm(last + 900)}. Uueneb iga tund.` + (F.error ? ` Viga: ${F.error}` : "");
   document.getElementById("flowCard").hidden = false;
-  drawFlows();
+  drawFlows(); if (window._map) drawMap();
 }).catch(() => {});
 
 function drawFlows() {
@@ -464,6 +483,7 @@ fetch("spread.json?v=" + Date.now()).then(r => r.ok ? r.json() : null).then(S =>
 }).catch(() => {});
 
 fetch("prices.json?v=" + Date.now()).then(r => r.json()).then(P => {
+  try { initMap(P); } catch (e) {}
   const conv = a => (a || []).map(([t, p]) => ({ t, v: p * 1.24 / 10 }));
   const pts = conv(P.ee);
   window._zones = { fi: conv(P.fi), lv: conv(P.lv) };
@@ -605,6 +625,68 @@ function fixAt(t) {
   const k = A.known.find(x => x.month === `${ET_MON[mo - 1]} ${yr}`);
   if (!k || typeof k.price !== "number") return null;
   return netOn() ? k.price + netFee(t, document.getElementById("netPkg").value) + FEES_SUM : k.price;
+}
+
+// Hinnatsoonide kaart (ülekande vaade)
+const MAP_Z = {
+  se1: { n: "SE1", x: 200, y: 60, side: "l" }, se2: { n: "SE2", x: 165, y: 155, side: "l" },
+  se3: { n: "SE3", x: 185, y: 262, side: "l" }, se4: { n: "SE4", x: 155, y: 362, side: "l" },
+  pl:  { n: "Poola", x: 245, y: 428, side: "l" }, fi: { n: "Soome", x: 345, y: 125, side: "r" },
+  ee:  { n: "Eesti", x: 375, y: 238, side: "r" }, lv: { n: "Läti", x: 385, y: 322, side: "r" },
+  lt:  { n: "Leedu", x: 350, y: 400, side: "r" },
+};
+const MAP_E = [["se1","se2"],["se2","se3"],["se3","se4"],["se1","fi"],["se3","fi"],["fi","ee"],["ee","lv"],["lv","lt"],["se4","lt"],["se4","pl"],["lt","pl"]];
+function initMap(P) {
+  const ee = P.ee || []; if (!ee.length) return;
+  const idx = {}; Object.keys(MAP_Z).forEach(z => { idx[z] = new Map((P[z] || []).map(p => [p[0], p[1]])); });
+  const ts = ee.map(p => p[0]);
+  window._map = { idx, ts };
+  const r = document.getElementById("mapT");
+  r.min = 0; r.max = ts.length - 1; r.step = 1;
+  const nowI = () => { const n = Date.now() / 1000; let i = ts.findIndex(t => t <= n && n < t + 900); return i < 0 ? ts.length - 1 : i; };
+  r.value = nowI();
+  r.addEventListener("input", drawMap);
+  document.getElementById("mapNow").addEventListener("click", () => { r.value = nowI(); drawMap(); });
+  const have = Object.keys(MAP_Z).filter(z => (P[z] || []).length);
+  document.getElementById("mapNote").textContent = `Andmed: ${P.source}${have.length < 9 ? ". Osa tsoonide hinnad puuduvad" : ""}. Ülekanne ja võimsus: Elering.`;
+  document.getElementById("mapCard").hidden = false;
+  drawMap();
+}
+function drawMap() {
+  const M = window._map; if (!M) return;
+  const t = M.ts[+document.getElementById("mapT").value];
+  document.getElementById("mapTL").textContent = `${dmy(t)} ${hm(t)}–${hm(t + 900)}`;
+  const raw = {}; Object.keys(MAP_Z).forEach(z => { const v = M.idx[z].get(t) ?? M.idx[z].get(Math.floor(t / 3600) * 3600); raw[z] = v == null ? null : v; });
+  const kv = v => v == null ? null : v * 1.24 / 10;
+  const vals = Object.values(raw).filter(v => v != null), lo = Math.min(...vals), hi = Math.max(...vals);
+  const shade = v => v == null ? 0.08 : 0.15 + 0.6 * (hi > lo ? (v - lo) / (hi - lo) : 0.5);
+  const f = window._flows ? flowAt(window._flows, t) : null;
+  const fl = f && t < f.t + 900 ? f : null;
+  let s = "", lab = "";
+  MAP_E.forEach(([a, b]) => {
+    const A = MAP_Z[a], B = MAP_Z[b], va = raw[a], vb = raw[b];
+    const same = va != null && vb != null && Math.abs(va - vb) < 0.01;
+    let link = null;
+    if (fl && ((a === "fi" && b === "ee"))) link = { v: fl.fi, u: fl.fiU, txt: fiDir(fl.fi) };
+    if (fl && ((a === "ee" && b === "lv"))) link = { v: fl.lv, u: fl.lvU, txt: lvDir(fl.lv) };
+    const full = link && link.u != null && link.u >= FULL;
+    const st = full ? `stroke="var(--risk)" stroke-width="5"` : same ? `stroke="var(--text)" stroke-width="5"` : `stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="5 5"`;
+    s += `<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" ${st} stroke-linecap="round"/>`;
+    if (link) {
+      const mx = (A.x + B.x) / 2 + 14, my = (A.y + B.y) / 2 + 4;
+      const col = full ? "var(--risk)" : link.u >= 0.8 ? "var(--watch)" : "var(--text-2)";
+      lab += `<text x="${mx}" y="${my}" style="fill:${col};font-size:12.5px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${full ? "täis · " : Math.round((link.u || 0) * 100) + "% · "}${mw(link.v)}</text>`;
+      lab += `<text x="${mx}" y="${my + 15}" style="fill:var(--muted);font-size:11.5px;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${link.txt}</text>`;
+    }
+  });
+  Object.entries(MAP_Z).forEach(([z, Z]) => {
+    const isEE = z === "ee", r = isEE ? 20 : 15, v = kv(raw[z]);
+    s += `<circle cx="${Z.x}" cy="${Z.y}" r="${r}" fill="var(--surface)"/><circle cx="${Z.x}" cy="${Z.y}" r="${r}" fill="var(--text)" fill-opacity="${shade(raw[z]).toFixed(2)}" ${isEE ? `stroke="var(--series)" stroke-width="3.5"` : ""}/>`;
+    const lx = Z.side === "l" ? Z.x - r - 8 : Z.x + r + 8, anc = Z.side === "l" ? "end" : "start";
+    s += `<text x="${lx}" y="${Z.y - 3}" text-anchor="${anc}" style="fill:var(--text-2)${isEE ? ";font-weight:700;fill:var(--text)" : ""}">${Z.n}</text>`;
+    s += `<text class="pv" x="${lx}" y="${Z.y + 15}" text-anchor="${anc}" ${isEE ? `style="font-weight:700"` : ""}>${v == null ? "–" : fmt(v, 2)}</text>`;
+  });
+  document.getElementById("mapSvg").innerHTML = s + lab;
 }
 
 function visZones() {
