@@ -689,6 +689,7 @@ function drawMap() {
       const col = full ? "var(--risk)" : link.u >= 0.8 ? "var(--watch)" : "var(--text-2)";
       lab += `<text x="${mx}" y="${my}" style="fill:${col};font-size:12.5px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${full ? "täis · " : Math.round((link.u || 0) * 100) + "% · "}${mw(link.v)}</text>`;
       lab += `<text x="${mx}" y="${my + 15}" style="fill:var(--muted);font-size:11.5px;paint-order:stroke;stroke:var(--surface);stroke-width:4px">${link.txt}</text>`;
+      hit += `<rect data-k="${a}-${b}" x="${mx - 4}" y="${my - 14}" width="130" height="36" fill="transparent" style="cursor:help"/>`;
     }
   });
   Object.entries(MAP_Z).forEach(([z, Z]) => {
@@ -699,13 +700,15 @@ function drawMap() {
       (dd != null ? `<br>Eestist ${Math.abs(dd) < 0.005 ? "ei erine" : `${dd > 0 ? "kallim" : "odavam"} ${fmt(Math.abs(dd), 2)} s/kWh`}` : "") +
       (day.length >= 80 ? `<br>Päeva keskmine ${fmt(day.reduce((p, q) => p + q, 0) / day.length * 1.24 / 10, 2)} s/kWh` : "");
     hit += `<circle data-k="${z}" cx="${Z.x}" cy="${Z.y}" r="${r + 10}" fill="transparent" style="cursor:help"/>`;
+    const LW = 70, lxx = Z.side === "l" ? Z.x - r - 8 - LW : Z.x + r + 4;
+    hit += `<rect data-k="${z}" x="${lxx}" y="${Z.y - 20}" width="${LW + 4}" height="42" fill="transparent" style="cursor:help"/>`;
     s += `<circle cx="${Z.x}" cy="${Z.y}" r="${r}" fill="var(--surface)"/><circle cx="${Z.x}" cy="${Z.y}" r="${r}" fill="var(--text)" fill-opacity="${shade(raw[z]).toFixed(2)}" ${isEE ? `stroke="var(--series)" stroke-width="3.5"` : ""}/>`;
     const lx = Z.side === "l" ? Z.x - r - 8 : Z.x + r + 8, anc = Z.side === "l" ? "end" : "start";
     s += `<text x="${lx}" y="${Z.y - 3}" text-anchor="${anc}" style="fill:var(--text-2)${isEE ? ";font-weight:700;fill:var(--text)" : ""}">${Z.n}</text>`;
     s += `<text class="pv" x="${lx}" y="${Z.y + 15}" text-anchor="${anc}" ${isEE ? `style="font-weight:700"` : ""}>${v == null ? "–" : fmt(v, 2)}</text>`;
   });
   const svg = document.getElementById("mapSvg");
-  svg.innerHTML = s + lab + hit;
+  svg.innerHTML = s + lab + hit.split("\n").join("");
   const tip = document.getElementById("mapTip"), wrap = document.getElementById("mapWrap");
   const show = e => {
     const el = e.target.closest("[data-k]"); if (!el) { tip.style.opacity = 0; return; }
