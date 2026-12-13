@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "futuresDate": "12.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -188,10 +188,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Vattenfall lükkas 7. detsembril Ringhals 3 taaskäivituse juba üheksandat korda edasi, nüüd 28. detsembrile, sest oodatakse reaktori jahutuspumba tihendi kontrolli; mais alanud hooldus võib kujuneda Rootsi pikimaks reaktoriseisakuks kümne aasta jooksul. Tihendilekke tõttu seisnud Ringhals 4 taaskäivitus lükkus Vattenfalli 11. detsembri teate järgi päeva võrra, 13. detsembrile, ja normaalne tootmine peaks saabuma esmaspäeval; Forsmarki kõik kolm reaktorit töötavad. Lõuna-Rootsi hind on 2022. aastast saati kõrgeim ning see ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
+      "text": "Vattenfall lükkas 7. detsembril Ringhals 3 taaskäivituse juba üheksandat korda edasi, nüüd 28. detsembrile, sest oodatakse reaktori jahutuspumba tihendi kontrolli; mais alanud hooldus võib kujuneda Rootsi pikimaks reaktoriseisakuks kümne aasta jooksul. Tihendilekke tõttu seisnud Ringhals 4 taaskäivitus lükkus Vattenfalli 12. detsembri õhtuse teate järgi taas, nüüd 14. detsembri keskpäevale, nii et praegu seisavad mõlemad Ringhalsi reaktorid; Forsmarki kõik kolm reaktorit töötavad. Lõuna-Rootsi hind on 2022. aastast saati kõrgeim ning see ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
       "source": "Vattenfall",
       "url": "https://group.vattenfall.com/se/nyheter-och-press/nyheter/2026/lackage-i-reaktorkylpump--ringhals-4-tas-ur-drift",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
