@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "futuresDate": "12.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -188,10 +188,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Vattenfall lükkas 7. detsembril Ringhals 3 taaskäivituse juba üheksandat korda edasi, nüüd 28. detsembrile, sest oodatakse reaktori jahutuspumba tihendi kontrolli; mais alanud hooldus võib kujuneda Rootsi pikimaks reaktoriseisakuks kümne aasta jooksul. Tihendilekke tõttu seisnud Ringhals 4 taaskäivitus lükkus Vattenfalli 12. detsembri õhtuse teate järgi taas, nüüd 14. detsembri keskpäevale, nii et praegu seisavad mõlemad Ringhalsi reaktorid; Forsmarki kõik kolm reaktorit töötavad. Lõuna-Rootsi hind on 2022. aastast saati kõrgeim ning see ja Saksamaa kallis hind jõuavad NordBalti kaudu Baltikumi.",
-      "source": "Vattenfall",
-      "url": "https://group.vattenfall.com/se/nyheter-och-press/nyheter/2026/lackage-i-reaktorkylpump--ringhals-4-tas-ur-drift",
-      "date": "2026-12-12"
+      "text": "Tihendilekke tõttu seisnud Ringhals 4 käivitati 14. detsembril, kuid turbiini aurulekke tõttu töötab see esialgu poole võimsusega; täisvõimsust oodatakse 17. detsembri õhtuks. Ringhals 3 taaskäivitus on lükatud 28. detsembrile ning Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "source": "Placera (TT/SVT)",
+      "url": "https://www.placera.se/nyheter/ringhals-4-aterstartas-med-halv-effekt-2026-12-14",
+      "date": "2026-12-14"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -204,10 +204,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) püsis 10. detsembril umbes 77 €/MWh juures, kahe kuu madalaimal tasemel, sest USA LNG-d suunatakse Euroopasse; ELi gaasihoidlad tühjenevad aga kümnendi kiireimas tempos ja on aastatagusest tunduvalt tühjemad. Jaanuaris jõustub Venemaa gaasi impordikeeld.",
-      "source": "FinScans",
-      "url": "https://finscans.com/news/2026/12/10/dutch-ttf-gas-prices-hold-near-two-month-lows-at-7670-euros",
-      "date": "2026-12-10"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 14. detsembril umbes 72 €/MWh-ni, üle kahe kuu madalaimale tasemele, kuid ELi gaasihoidlad olid 11. detsembril vaid 58% täis (aasta varem 71%, viie aasta keskmine 78%). 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
+      "source": "Tradingpedia",
+      "url": "https://www.tradingpedia.com/2026/12/14/eu-gas-slides-to-multi-month-lows-despite-flashpoints/",
+      "date": "2026-12-14"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
