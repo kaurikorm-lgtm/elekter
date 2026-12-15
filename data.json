@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "futuresDate": "14.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -213,10 +213,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 14. detsembril umbes 72 €/MWh-ni, üle kahe kuu madalaimale tasemele, kuid ELi gaasihoidlad olid 11. detsembril vaid 58% täis (aasta varem 71%, viie aasta keskmine 78%). 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) püsis 15. detsembril umbes 70 €/MWh juures, üle kahe kuu madalaimal tasemel, mida toetavad rekordilähedane LNG import ja leebemad ilmaprognoosid Euroopas. ELi gaasihoidlad olid 14. detsembril aga vaid umbes 58% täis, ligi 20 protsendipunkti alla tavapärase taseme, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
       "source": "Tradingpedia",
-      "url": "https://www.tradingpedia.com/2026/12/14/eu-gas-slides-to-multi-month-lows-despite-flashpoints/",
-      "date": "2026-12-14"
+      "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/",
+      "date": "2026-12-15"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
