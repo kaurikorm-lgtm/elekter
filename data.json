@@ -213,10 +213,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) püsis 15. detsembril umbes 70 €/MWh juures, üle kahe kuu madalaimal tasemel, mida toetavad rekordilähedane LNG import ja leebemad ilmaprognoosid Euroopas. ELi gaasihoidlad olid 14. detsembril aga vaid umbes 58% täis, ligi 20 protsendipunkti alla tavapärase taseme, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
-      "source": "Tradingpedia",
-      "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/",
-      "date": "2026-12-15"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 16. detsembril umbes 69 €/MWh-ni, esimest korda alates septembrist alla 70 €/MWh, mida toetavad rekordiline LNG import ja leebe november. ELi gaasihoidlad olid 15. detsembril aga vaid 57% täis, kümnendi madalaimal tasemel, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
+      "source": "FinScans",
+      "url": "https://finscans.com/news/2026/12/16/european-gas-prices-slip-below-70-for-first-time-since",
+      "date": "2026-12-16"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
@@ -235,12 +235,11 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Ilm: külmaoht ja vähene tuul",
-      "status": "risk",
-      "text": "Stratosfääri polaarpööris on novembris lagunemas rekordiliselt vara, mis suurendab külma ilma tõenäosust Euroopas; Wood Mackenzie hinnangul võib külm avalduda detsembris ja jaanuaris. Kütteperioodi algus on olnud Põhja-Euroopas külm ja vähese tuulega ning ELi gaasihoidlate täitmine on novembris kiiresti vähenenud. Pikk külm ja tuulevaikne periood tõstaks hindu kogu Baltikumis.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
-      "date": "2026-11-21"
+      "title": "Ilm: lähipäevad soojad ja tuulised",
+      "status": "watch",
+      "text": "16.–18. detsembril on Eestis sooja kuni 7 °C ning edela- ja läänetuul 5–12 m/s, rannikul puhanguti kuni 17 m/s, mis suurendab tuuletoodangut ja vähendab kütteks kuluvat elektrit. Pikem külmaoht püsib, sest Euroopa gaasi- ja Põhjamaade hüdrovarud on madalad ning külm ja tuulevaikne periood tõstaks hindu kogu Baltikumis.",
+      "source": "Vara.ee",
+      "url": "https://www.vara.ee/ilm-lahipaevadel-15-detsember-18-detsember-2026/"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
