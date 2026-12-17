@@ -7,9 +7,13 @@ on:
     - cron: "7 * * * *"   # iga tund
     # Järgmise päeva hinnad avaldatakse ~11:45 UTC; GitHub jätab tunniseid käivitusi
     # sageli vahele, seega lisakäivitused avaldamise järel
+    # (17.12.2026 jäid kõik need vahele – seepärast tihedam võrk kuni 16 UTC;
+    # kui homsed hinnad on juba olemas, on lisakäivitus kahjutu)
     - cron: "52 11 * * *"
-    - cron: "12,27,42 12 * * *"
-    - cron: "17 13 * * *"
+    - cron: "3,12,23,27,38,42,53 12 * * *"
+    - cron: "4,17,33,48 13 * * *"
+    - cron: "13,36,51 14 * * *"
+    - cron: "22,44 15 * * *"
   workflow_dispatch:
 
 permissions:
