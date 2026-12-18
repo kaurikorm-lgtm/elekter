@@ -201,10 +201,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Tihendilekke tõttu seisnud Ringhals 4 käivitati 14. detsembril, kuid turbiini aurulekke tõttu töötab see esialgu poole võimsusega; täisvõimsust oodatakse 17. detsembri õhtuks. Ringhals 3 taaskäivitus on lükatud 28. detsembrile ning Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
-      "source": "Placera (TT/SVT)",
-      "url": "https://www.placera.se/nyheter/ringhals-4-aterstartas-med-halv-effekt-2026-12-14",
-      "date": "2026-12-14"
+      "text": "Ringhals 4, mis töötas turbiini aurulekke tõttu poole võimsusega, oli 18. detsembriks jõudnud umbes 93% võimsuseni; piirangu lõppu oodatakse 19. detsembril. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril. Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad täisvõimsusel. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "source": "Nordisk Kärnkraft (reaktorite seis)",
+      "url": "https://www.nordiskkarnkraft.se/en/se",
+      "date": "2026-12-18"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -217,10 +217,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) langes 16. detsembril umbes 69 €/MWh-ni, esimest korda alates septembrist alla 70 €/MWh, mida toetavad rekordiline LNG import ja leebe november. ELi gaasihoidlad olid 15. detsembril aga vaid 57% täis, kümnendi madalaimal tasemel, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
-      "source": "FinScans",
-      "url": "https://finscans.com/news/2026/12/16/european-gas-prices-slip-below-70-for-first-time-since",
-      "date": "2026-12-16"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) tõusis 17. detsembril 4,2% ehk 69,80 €/MWh-ni, olles päev varem langenud kolme ja poole kuu madalaimale tasemele (67 €/MWh); tõusu põhjustas muu hulgas Norra Kollsnesi gaasitehase remont. ELi gaasihoidlad olid 16. detsembril vaid umbes 57% täis (viie aasta keskmine umbes 76%) ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
+      "source": "Serbia Energy",
+      "url": "https://serbia-energy.eu/ttf-gas-rebounds-4-2-to-e69-80-mwh-on-norwegian-outage-and-low-storage/",
+      "date": "2026-12-18"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
@@ -239,11 +239,12 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Ilm: lähipäevad soojad ja tuulised",
+      "title": "Ilm: jõuludeni püsib pehme ilm",
       "status": "watch",
-      "text": "16.–18. detsembril on Eestis sooja kuni 7 °C ning edela- ja läänetuul 5–12 m/s, rannikul puhanguti kuni 17 m/s, mis suurendab tuuletoodangut ja vähendab kütteks kuluvat elektrit. Pikem külmaoht püsib, sest Euroopa gaasi- ja Põhjamaade hüdrovarud on madalad ning külm ja tuulevaikne periood tõstaks hindu kogu Baltikumis.",
-      "source": "Vara.ee",
-      "url": "https://www.vara.ee/ilm-lahipaevadel-15-detsember-18-detsember-2026/"
+      "text": "Keskkonnaagentuuri prognoosi järgi püsib 18.–24. detsembril õhutemperatuur enamasti −2 kuni +5 °C vahel ning sajab vihma ja lörtsi, mis hoiab küttevajaduse mõõduka. Tugevam kagutuul on laupäeval, 19. detsembril, edaspidi on tuul nõrgem või mõõdukas. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
+      "source": "Keskkonnaagentuur",
+      "url": "https://www.ilmateenistus.ee/ilm/prognoosid/nadala-ja-kuuprognoos/nadalaprognoos/",
+      "date": "2026-12-17"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
