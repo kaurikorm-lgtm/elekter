@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "futuresDate": "18.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -201,10 +201,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Ringhals 4, mis töötas turbiini aurulekke tõttu poole võimsusega, oli 18. detsembriks jõudnud umbes 93% võimsuseni; piirangu lõppu oodatakse 19. detsembril. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril. Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad täisvõimsusel. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
-      "source": "Nordisk Kärnkraft (reaktorite seis)",
-      "url": "https://www.nordiskkarnkraft.se/en/se",
-      "date": "2026-12-18"
+      "text": "Ringhals 4 töötab pärast turbiini aurulekke parandamist taas peaaegu täisvõimsusel (19. detsembril umbes 1107 MW 1134-st). Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril. Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad täisvõimsusel. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "source": "Elpriset.nu (reaktorite seis)",
+      "url": "https://elpriset.nu/karnkraft-status/",
+      "date": "2026-12-19"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -217,9 +217,9 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) tõusis 17. detsembril 4,2% ehk 69,80 €/MWh-ni, olles päev varem langenud kolme ja poole kuu madalaimale tasemele (67 €/MWh); tõusu põhjustas muu hulgas Norra Kollsnesi gaasitehase remont. ELi gaasihoidlad olid 16. detsembril vaid umbes 57% täis (viie aasta keskmine umbes 76%) ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
-      "source": "Serbia Energy",
-      "url": "https://serbia-energy.eu/ttf-gas-rebounds-4-2-to-e69-80-mwh-on-norwegian-outage-and-low-storage/",
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) oli 18. detsembril umbes 71 €/MWh ehk tõusis teist päeva järjest. ELi gaasihoidlad olid 16. detsembril vaid umbes 56% täis, mis on selle aja kohta vähemalt kümne aasta madalaim tase, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
       "date": "2026-12-18"
     },
     {
