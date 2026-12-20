@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "futuresDate": "18.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -191,20 +191,20 @@
   ],
   "factors": [
     {
-      "title": "Auvere elektrijaam taas töös",
+      "title": "Auvere elektrijaam töötab, kuid ventilaator vibreerib",
       "status": "watch",
-      "text": "Auvere elektrijaam (umbes 270 MW), mis seiskus 30. novembril katla aurutoru lekke tõttu, käivitati turuteadete järgi 10. detsembri varahommikul – oodatust (14. detsember) varem – ja deklareeritud võimsus on taas täis. Jaam on sel aastal korduvalt rikete tõttu seiskunud, seega uue rikke oht püsib.",
+      "text": "Auvere elektrijaam (umbes 270 MW) on pärast 30. novembri aurutoru leket alates 10. detsembrist taas töös ja deklareeritud võimsus on täis. Turuteate järgi ei osale jaam aga 18.–22. detsembril ventilaatori suurenenud vibratsiooni tõttu Balti sagedusreservide turul. Jaam on sel aastal korduvalt rikete tõttu seiskunud, seega uue rikke oht püsib.",
       "source": "Auvere Monitor (Nord Pooli turuteated)",
       "url": "https://kasauvereonkatki.ee/",
-      "date": "2026-12-10"
+      "date": "2026-12-20"
     },
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Ringhals 4 töötab pärast turbiini aurulekke parandamist taas peaaegu täisvõimsusel (19. detsembril umbes 1107 MW 1134-st). Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril. Forsmarki kolm reaktorit ja Oskarshamn 3 töötavad täisvõimsusel. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
-      "source": "Elpriset.nu (reaktorite seis)",
-      "url": "https://elpriset.nu/karnkraft-status/",
-      "date": "2026-12-19"
+      "text": "20. detsembril töötas kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täis- või peaaegu täisvõimsusel. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "source": "Nordisk Kärnkraft (reaktorite seis)",
+      "url": "https://www.nordiskkarnkraft.se/en/se",
+      "date": "2026-12-20"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -241,10 +241,10 @@
     {
       "title": "Ilm: jõuludeni püsib pehme ilm",
       "status": "watch",
-      "text": "Keskkonnaagentuuri prognoosi järgi püsib 18.–24. detsembril õhutemperatuur enamasti −2 kuni +5 °C vahel ning sajab vihma ja lörtsi, mis hoiab küttevajaduse mõõduka. Tugevam kagutuul on laupäeval, 19. detsembril, edaspidi on tuul nõrgem või mõõdukas. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
+      "text": "Keskkonnaagentuuri prognoosi järgi püsib 21.–25. detsembril õhutemperatuur enamasti 0 kuni +6 °C ning sajab sageli vihma, mis hoiab küttevajaduse mõõduka. Esmaspäeval, 21. detsembril, on tuul nõrk, kuid 24. detsembril tugev, mis aitab hinda alla tuua. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
       "source": "Keskkonnaagentuur",
       "url": "https://www.ilmateenistus.ee/ilm/prognoosid/nadala-ja-kuuprognoos/nadalaprognoos/",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
