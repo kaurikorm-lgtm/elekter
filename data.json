@@ -216,11 +216,11 @@
     },
     {
       "title": "Maagaasi hind ja varud",
-      "status": "risk",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Euroopa gaasi hind (TTF) oli 18. detsembril umbes 71 €/MWh ehk tõusis teist päeva järjest. ELi gaasihoidlad olid 16. detsembril vaid umbes 56% täis, mis on selle aja kohta vähemalt kümne aasta madalaim tase, ning 1. jaanuarist jõustub Venemaa LNG impordikeeld.",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "date": "2026-12-18"
+      "status": "watch",
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Pehme ilma ja rekordilise LNG-impordi tõttu langes Euroopa gaasi hind (TTF) 21. detsembril umbes 66 €/MWh-ni, mis on 16 nädala madalaim tase. ELi gaasihoidlad on aga vaid umbes 56% täis (ligi 12 protsendipunkti vähem kui aasta tagasi) ja 1. jaanuarist jõustub Venemaa LNG impordikeeld, nii et külmalaine võib hinna kiiresti tagasi tõsta.",
+      "source": "Tradingpedia",
+      "url": "https://www.tradingpedia.com/2026/12/21/ttf-gas-hits-16-week-low-on-milder-holiday-forecasts/",
+      "date": "2026-12-21"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
@@ -239,12 +239,12 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Ilm: jõuludeni püsib pehme ilm",
+      "title": "Ilm: jõulud tulevad soojad ja lumeta",
       "status": "watch",
-      "text": "Keskkonnaagentuuri prognoosi järgi püsib 21.–25. detsembril õhutemperatuur enamasti 0 kuni +6 °C ning sajab sageli vihma, mis hoiab küttevajaduse mõõduka. Esmaspäeval, 21. detsembril, on tuul nõrk, kuid 24. detsembril tugev, mis aitab hinda alla tuua. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
-      "source": "Keskkonnaagentuur",
-      "url": "https://www.ilmateenistus.ee/ilm/prognoosid/nadala-ja-kuuprognoos/nadalaprognoos/",
-      "date": "2026-12-18"
+      "text": "Atlandi soe õhk hoiab jõulupühadel temperatuuri enamasti 0 kuni +4 °C, teisel jõulupühal kuni +7 °C, mis hoiab küttevajaduse mõõduka. Jõululaupäeval ja esimesel pühal on tuul nõrk, kuid 26. detsembril puhub tugev lõuna- ja edelatuul, mis aitab hinda alla tuua. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
+      "source": "ERR Novaator",
+      "url": "https://novaator.err.ee/1610230840/soe-atlandi-ohk-jatab-tanavused-joulud-lumeta",
+      "date": "2026-12-21"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
