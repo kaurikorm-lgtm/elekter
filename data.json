@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "futuresDate": "23.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -200,20 +200,20 @@
   ],
   "factors": [
     {
-      "title": "Auvere elektrijaam töötab, kuid ventilaator vibreerib",
-      "status": "watch",
-      "text": "Auvere elektrijaam (umbes 270 MW) on pärast 30. novembri aurutoru leket alates 10. detsembrist taas töös ja deklareeritud võimsus on täis. Turuteate järgi ei osale jaam aga 18.–22. detsembril ventilaatori suurenenud vibratsiooni tõttu Balti sagedusreservide turul. Jaam on sel aastal korduvalt rikete tõttu seiskunud, seega uue rikke oht püsib.",
+      "title": "Auvere elektrijaam läheb 26. detsembril hooldusesse",
+      "status": "risk",
+      "text": "Nord Pooli turuteate järgi algab Auvere elektrijaamas (umbes 270 MW) plaaniline hooldusseisak 26. detsembril kell 01.00 Eesti aja järgi ja jaama võimsus on siis 0 MW. Hoolduse lõppkuupäeva teates ei ole. Enne seda töötab jaam täisvõimsusel, kuid ventilaatori vibratsiooni tõttu ei osale ta Balti sagedusreservide turul.",
       "source": "Auvere Monitor (Nord Pooli turuteated)",
       "url": "https://kasauvereonkatki.ee/",
-      "date": "2026-12-20"
+      "date": "2026-12-24"
     },
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "20. detsembril töötas kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täis- või peaaegu täisvõimsusel. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "text": "24. detsembril töötas kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täisvõimsusel, kokku umbes 6000 MW. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
       "source": "Nordisk Kärnkraft (reaktorite seis)",
       "url": "https://www.nordiskkarnkraft.se/en/se",
-      "date": "2026-12-20"
+      "date": "2026-12-24"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
