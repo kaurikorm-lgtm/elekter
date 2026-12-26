@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "futuresDate": "25.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -210,10 +210,10 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "24. detsembril töötas kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täisvõimsusel, kokku umbes 6000 MW. Ringhals 3 (umbes 1080 MW) seisab endiselt ja peaks käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "text": "25. detsembri seisuga töötab kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3). Ringhals 3 (umbes 1080 MW) seisab endiselt ja Vattenfalli viimase teate järgi peaks see käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
       "source": "Nordisk Kärnkraft (reaktorite seis)",
-      "url": "https://www.nordiskkarnkraft.se/en/se",
-      "date": "2026-12-24"
+      "url": "https://www.nordiskkarnkraft.se/en/se/ringhals/ringhals-3",
+      "date": "2026-12-25"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -240,12 +240,12 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Olkiluoto 3 taas täisvõimsusel",
+      "title": "Soome tuumajaamad töötavad peaaegu täisvõimsusel",
       "status": "ok",
-      "text": "OL3 (1600 MW) tootis pärast turbiinipoolset riket mõned päevad vaid umbes 440 MW, kuid Nord Pooli turuteate järgi lõppes piirang 8. detsembri õhtul ja reaktor töötab jälle täisvõimsusel. See langetab Soome hinda ja suurendab odavat importi Eestisse, kuigi pärast sügisest hooldust on OL3 korduvalt rikete tõttu seiskunud.",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261383",
-      "date": "2026-12-09"
+      "text": "26. detsembri hommikul tootsid Soome reaktorid kokku umbes 4160 MW 4400 MW-st: OL3 umbes 1510 MW ja Loviisa mõlemad plokid täisvõimsusel. OL2 võimsus on generaatori rootori tõttu piiratud 735 MW-ni eeldatavalt 18. aprillini 2027. Pärast sügisest hooldust on OL3 korduvalt rikete tõttu seiskunud.",
+      "source": "Nordisk Kärnkraft (Soome reaktorite seis)",
+      "url": "https://www.nordiskkarnkraft.se/en/fi",
+      "date": "2026-12-26"
     },
     {
       "title": "Ilm: jõulud tulevad soojad ja lumeta",
