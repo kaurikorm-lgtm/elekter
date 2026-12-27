@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "futuresDate": "25.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -200,20 +200,20 @@
   ],
   "factors": [
     {
-      "title": "Auvere elektrijaam läheb 26. detsembril hooldusesse",
-      "status": "risk",
-      "text": "Nord Pooli turuteate järgi algab Auvere elektrijaamas (umbes 270 MW) plaaniline hooldusseisak 26. detsembril kell 01.00 Eesti aja järgi ja jaama võimsus on siis 0 MW. Hoolduse lõppkuupäeva teates ei ole. Enne seda töötab jaam täisvõimsusel, kuid ventilaatori vibratsiooni tõttu ei osale ta Balti sagedusreservide turul.",
+      "title": "Auvere elektrijaam on lühikeselt hoolduselt tagasi",
+      "status": "watch",
+      "text": "Auvere elektrijaama (umbes 274 MW) 26. detsembril alanud plaaniline seisak lõppes juba samal päeval kell 18.30 Eesti aja järgi ning jaam on taas täisvõimsusel saadaval; uut seisakut pole teatatud. Jaam on sel talvel korduvalt rikete tõttu seiskunud, mistõttu see on külma ja tuulevaikse ilmaga hinnarisk.",
       "source": "Auvere Monitor (Nord Pooli turuteated)",
       "url": "https://kasauvereonkatki.ee/",
-      "date": "2026-12-24"
+      "date": "2026-12-27"
     },
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "25. detsembri seisuga töötab kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3). Ringhals 3 (umbes 1080 MW) seisab endiselt ja Vattenfalli viimase teate järgi peaks see käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "text": "27. detsembri seisuga töötab kuuest Rootsi reaktorist viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3). Ringhals 3 (umbes 1080 MW) seisab endiselt ja Vattenfalli viimase teate järgi peaks see käivituma 28. detsembril, kuid tähtaega on korduvalt edasi lükatud. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
       "source": "Nordisk Kärnkraft (reaktorite seis)",
       "url": "https://www.nordiskkarnkraft.se/en/se/ringhals/ringhals-3",
-      "date": "2026-12-25"
+      "date": "2026-12-27"
     },
     {
       "title": "Eesti–Läti ühenduse piirangud",
@@ -226,10 +226,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "watch",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Pehme ilma ja rekordilise LNG-impordi tõttu langes Euroopa gaasi hind (TTF) 21. detsembril umbes 66 €/MWh-ni, mis on 16 nädala madalaim tase. ELi gaasihoidlad on aga vaid umbes 56% täis (ligi 12 protsendipunkti vähem kui aasta tagasi) ja 1. jaanuarist jõustub Venemaa LNG impordikeeld, nii et külmalaine võib hinna kiiresti tagasi tõsta.",
-      "source": "Tradingpedia",
-      "url": "https://www.tradingpedia.com/2026/12/21/ttf-gas-hits-16-week-low-on-milder-holiday-forecasts/",
-      "date": "2026-12-21"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Pehme ilma ja peaaegu rekordilise LNG-impordi tõttu sulgus Euroopa gaasi hind (TTF) 25. detsembril 64,75 €/MWh juures, kuu ajaga umbes 26% madalamal. ELi gaasihoidlad olid 22. detsembril aga vaid 54,95% täis (11,5 protsendipunkti vähem kui aasta tagasi) ning 1. jaanuarist jõustub Venemaa LNG impordikeeld, nii et külmalaine või häired LNG-veos (22. detsembril rünnati Hormuzi väinas kahte LNG-tankerit) võivad hinna kiiresti tagasi tõsta.",
+      "source": "Le Private Banker",
+      "url": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/",
+      "date": "2026-12-26"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
@@ -248,12 +248,12 @@
       "date": "2026-12-26"
     },
     {
-      "title": "Ilm: jõulud tulevad soojad ja lumeta",
-      "status": "watch",
-      "text": "Atlandi soe õhk hoiab jõulupühadel temperatuuri enamasti 0 kuni +4 °C, teisel jõulupühal kuni +7 °C, mis hoiab küttevajaduse mõõduka. Jõululaupäeval ja esimesel pühal on tuul nõrk, kuid 26. detsembril puhub tugev lõuna- ja edelatuul, mis aitab hinda alla tuua. Külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
-      "source": "ERR Novaator",
-      "url": "https://novaator.err.ee/1610230840/soe-atlandi-ohk-jatab-tanavused-joulud-lumeta",
-      "date": "2026-12-21"
+      "title": "Ilm: aasta lõpp tuleb soe, vihmane ja tuuline",
+      "status": "ok",
+      "text": "Prognoosi järgi püsib ilm aasta viimastel päevadel pilves ja sajune, temperatuur on 0 kuni +5 °C ning lõuna- ja edelatuul puhub 5–12 m/s, rannikul puhanguti kuni 18–20 m/s. Tugev tuul ja mõõdukas küttevajadus aitavad hinda all hoida; külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
+      "source": "Järva Teataja",
+      "url": "https://jarvateataja.postimees.ee/8607585/ilmarindel-muutusteta-aasta-viimased-paevad-tulevad-vihmased-ja-tuulised",
+      "date": "2026-12-26"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
