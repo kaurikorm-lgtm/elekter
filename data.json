@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "futuresDate": "29.12.2026",
+  "updated": "2026-12-30",
+  "futuresDate": "30.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
     "url": "https://sahkotutka.fi/futuurit"
@@ -9,13 +9,13 @@
   "eeSpread": {
     "winter": [
       40,
-      80
+      70
     ],
     "summer": [
       10,
       30
     ],
-    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 49 €/MWh) ja viimase 30 päeva keskmisel (umbes 74 €/MWh)."
+    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 42 €/MWh) ja viimase 30 päeva keskmisel (umbes 69 €/MWh)."
   },
   "profileFactor": {
     "winter": 0.9,
@@ -25,64 +25,64 @@
     {
       "period": "2027-01",
       "label": "Jaan 2027",
-      "system": 124.75,
-      "fi": 104.15
+      "system": 125.0,
+      "fi": 105.0
     },
     {
       "period": "2027-02",
       "label": "Veebr 2027",
       "system": 126.25,
-      "fi": 122.25
+      "fi": 122.1
     },
     {
       "period": "2027-03",
       "label": "Märts 2027",
-      "system": 96.7,
-      "fi": 66.75
+      "system": 97.5,
+      "fi": 67.85
     },
     {
       "period": "2027-04",
       "label": "Apr 2027",
       "system": 91.5,
-      "fi": 70.35
+      "fi": 70.0
     },
     {
       "period": "2027-05",
       "label": "Mai 2027",
       "system": 65.0,
-      "fi": 43.85
+      "fi": 43.5
     },
     {
       "period": "2027-06",
       "label": "Juuni 2027",
-      "system": 49.5,
-      "fi": 28.35
+      "system": 50.0,
+      "fi": 28.5
     }
   ],
   "quarters": [
     {
       "label": "Q1 2027",
       "winter": true,
-      "system": 116.0,
-      "fi": 97.5
+      "system": 115.9,
+      "fi": 97.15
     },
     {
       "label": "Q2 2027",
       "winter": false,
-      "system": 68.85,
-      "fi": 47.7
+      "system": 68.98,
+      "fi": 47.48
     },
     {
       "label": "Q3 2027",
       "winter": false,
-      "system": 48.3,
-      "fi": 38.3
+      "system": 48.33,
+      "fi": 38.33
     },
     {
       "label": "Q4 2027",
       "winter": true,
       "system": 72.75,
-      "fi": 66.25
+      "fi": 66.75
     }
   ],
   "alexela": {
