@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "futuresDate": "30.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -8,14 +8,14 @@
   "vat": 1.24,
   "eeSpread": {
     "winter": [
-      40,
+      30,
       70
     ],
     "summer": [
       10,
       30
     ],
-    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 42 €/MWh) ja viimase 30 päeva keskmisel (umbes 69 €/MWh)."
+    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 40 €/MWh) ja viimase 30 päeva keskmisel (umbes 68 €/MWh)."
   },
   "profileFactor": {
     "winter": 0.9,
