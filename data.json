@@ -213,7 +213,7 @@
     {
       "title": "Rootsi tuumajaamad ja Kesk-Euroopa hind",
       "status": "risk",
-      "text": "Kuuest Rootsi reaktorist töötab viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täisvõimsusel. Ringhals 3 (1081 MW) seisab 4. maist ning Vattenfall lükkas 29. detsembril selle tagasitulekut taas edasi – 30. detsembrilt 6.–7. jaanuarile 2027. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
+      "text": "Kuuest Rootsi reaktorist töötab viis (Ringhals 4, Forsmark 1–3 ja Oskarshamn 3) täisvõimsusel. Ringhals 3 (1081 MW) seisab 4. maist; Vattenfall lükkas 29. detsembril selle tagasitulekut taas edasi ning 1. jaanuari seisuga oodatakse käivitamist 6.–7. jaanuaril 2027, millele järgneb umbes 60-tunnine võimsuse tõstmine. Lõuna-Rootsi ja Saksamaa kallis hind jõuab NordBalti kaudu Baltikumi.",
       "source": "Affärsvärlden",
       "url": "https://www.affarsvarlden.se/artikel/ny-forsening-for-ringhals-3",
       "date": "2026-12-29"
@@ -229,10 +229,10 @@
     {
       "title": "Maagaasi hind ja varud",
       "status": "watch",
-      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Pehme ilma ja peaaegu rekordilise LNG-impordi tõttu sulgus Euroopa gaasi hind (TTF) 25. detsembril 64,75 €/MWh juures, kuu ajaga umbes 26% madalamal. ELi gaasihoidlad olid 22. detsembril aga vaid 54,95% täis (11,5 protsendipunkti vähem kui aasta tagasi) ning 1. jaanuarist jõustub Venemaa LNG impordikeeld, nii et külmalaine või häired LNG-veos (22. detsembril rünnati Hormuzi väinas kahte LNG-tankerit) võivad hinna kiiresti tagasi tõsta.",
-      "source": "Le Private Banker",
-      "url": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/",
-      "date": "2026-12-26"
+      "text": "Gaasijaamad määravad praegu sageli Baltikumi elektri hinna. Pehme ilma ja rekordilise USA LNG-impordi tõttu langes Euroopa gaasi hind (TTF) 30. detsembril umbes 64 €/MWh-ni, mis on madalaim alates augustist, kuid ikka üle kahe korra kõrgem kui aasta eest. ELi gaasihoidlad olid 29. detsembril vaid 54,7% täis (viie aasta keskmine samal ajal umbes 73%) ning Katari LNG-tarneid häirib jätkuvalt Hormuzi väina olukord, nii et külmalaine võib hinna kiiresti tagasi tõsta.",
+      "source": "FinScans",
+      "url": "https://finscans.com/news/2026/12/30/dutch-ttf-gas-prices-slip-below-68-as-eu-storage-draws-slow",
+      "date": "2026-12-30"
     },
     {
       "title": "Elering: varustuskindlus on tagatud, kuid hinnatippe võib tulla",
@@ -251,12 +251,12 @@
       "date": "2026-12-26"
     },
     {
-      "title": "Ilm: aasta lõpp tuleb soe, vihmane ja tuuline",
+      "title": "Ilm: aasta algab pehme ja sajusena",
       "status": "ok",
-      "text": "Prognoosi järgi püsib ilm aasta viimastel päevadel pilves ja sajune, temperatuur on 0 kuni +5 °C ning lõuna- ja edelatuul puhub 5–12 m/s, rannikul puhanguti kuni 18–20 m/s. Tugev tuul ja mõõdukas küttevajadus aitavad hinda all hoida; külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
-      "source": "Järva Teataja",
-      "url": "https://jarvateataja.postimees.ee/8607585/ilmarindel-muutusteta-aasta-viimased-paevad-tulevad-vihmased-ja-tuulised",
-      "date": "2026-12-26"
+      "text": "Aasta esimestel päevadel on ilm pilves ja sajune, temperatuur +2 kuni +5 °C ning lõuna- ja kagutuul puhub 4–10 m/s, rannikul puhanguti kuni 15 m/s; järgmise nädala alguseks jahtub ilm umbes 0 °C-ni ning sajab lund ja lörtsi. Pakast ei ennustata, mis hoiab küttevajaduse mõõdukana; külm ja tuulevaikne periood tõstaks madalate gaasi- ja hüdrovarude tõttu hindu kogu Baltikumis.",
+      "source": "ERR",
+      "url": "https://www.err.ee/1610238100/aasta-algab-vihma-ja-lortsiga",
+      "date": "2026-12-31"
     },
     {
       "title": "Valitsuse talvine toetus võrgutasule",
