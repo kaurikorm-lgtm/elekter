@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "futuresDate": "31.12.2026",
   "futuresSource": {
     "name": "Euronext Nord Pool sulgemishinnad (sahkotutka.fi, parassahko.fi kaudu)",
@@ -8,14 +8,14 @@
   "vat": 1.24,
   "eeSpread": {
     "winter": [
-      30,
+      40,
       70
     ],
     "summer": [
       10,
       30
     ],
-    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 40 €/MWh) ja viimase 30 päeva keskmisel (umbes 68 €/MWh)."
+    "note": "Vahemik põhineb viimase 12 kuu talvekuude keskmisel Eesti–Soome hinnavahel (umbes 47 €/MWh) ja viimase 30 päeva keskmisel (umbes 67 €/MWh)."
   },
   "profileFactor": {
     "winter": 0.9,
@@ -80,9 +80,9 @@
     }
   ],
   "alexela": {
-    "nextMonth": "Jaanuar 2027",
-    "nextPrice": 19.5,
-    "publishNote": "Alexela avaldas jaanuari baashinna (19,5 s/kWh). Valik tuleb teha äpis hiljemalt 28.12.2026; veebruari hind avaldatakse hiljemalt 20.01.2027.",
+    "nextMonth": "Veebruar 2027",
+    "nextPrice": null,
+    "publishNote": "Veebruari baashind avaldatakse hiljemalt 20.01.2027; valik tuleb teha äpis hiljemalt 28.01.2027.",
     "known": [
       {
         "month": "November 2026",
